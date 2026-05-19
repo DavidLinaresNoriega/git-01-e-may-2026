@@ -26,4 +26,12 @@ public class Calculadora {
     public double multiplicar(){
             return num1 * num2;
     }
+
+    public double dividir(){
+            if (num2 != 0){
+                return num1 / num2;
+            }else {
+                throw new ArithmeticException("No se puede dividir por cero");
+            }
+    }
 }
